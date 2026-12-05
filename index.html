@@ -1,124 +1,177 @@
+HTML
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="LawStudy India — free, simple-English law notes, Bare Act explanations, case laws and exam preparation resources for Indian law students.">
-  <title>LawStudy India | Law Made Simple</title>
-  <style>
-    :root{--navy:#10233f;--blue:#234d78;--gold:#d5a64b;--paper:#f6f7fa;--ink:#1c2635;--muted:#657184;--white:#fff}
-    *{box-sizing:border-box} html{scroll-behavior:smooth}
-    body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:var(--paper);color:var(--ink);line-height:1.6}
-    a{color:inherit;text-decoration:none}.container{width:min(1120px,92%);margin:auto}
-    header{background:var(--navy);color:white;position:sticky;top:0;z-index:5;box-shadow:0 3px 14px #0002}
-    .nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:15px 0}
-    .brand{font-weight:800;font-size:1.22rem;letter-spacing:.2px}.brand span{color:var(--gold)}
-    nav{display:flex;gap:22px;align-items:center;font-size:.95rem}nav a:hover{color:var(--gold)}
-    .hero{background:linear-gradient(120deg,#10233f 0%,#234d78 100%);color:white;padding:76px 0 70px}
-    .hero-grid{display:grid;grid-template-columns:1.35fr .65fr;gap:40px;align-items:center}
-    .eyebrow{color:var(--gold);font-weight:700;text-transform:uppercase;letter-spacing:2px;font-size:.78rem}
-    h1{font-size:clamp(2.3rem,5vw,4rem);line-height:1.12;margin:14px 0 18px;letter-spacing:-1.3px}
-    .hero p{color:#dbe5f1;max-width:620px;font-size:1.08rem}
-    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
-    .btn{display:inline-block;padding:12px 20px;border-radius:9px;font-weight:700;background:var(--gold);color:#17243a}
-    .btn-outline{border:1px solid #ffffff75;color:white;background:transparent}
-    .hero-mark{font-size:7rem;text-align:center;color:#ffffff20;border:1px solid #ffffff20;border-radius:28px;padding:30px}
-    section{padding:58px 0}.section-head{display:flex;justify-content:space-between;gap:20px;align-items:end;margin-bottom:25px}
-    h2{font-size:2rem;line-height:1.2;margin:0 0 8px;color:var(--navy)}.section-head p{margin:0;color:var(--muted)}
-    .search{width:min(330px,100%);padding:12px 15px;border:1px solid #d6dce5;border-radius:10px;font:inherit;background:white}
-    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-    .card{background:white;border:1px solid #e7eaf0;border-radius:15px;padding:22px;box-shadow:0 5px 20px #14233b08;transition:.2s}
-    .card:hover{transform:translateY(-3px);box-shadow:0 10px 25px #14233b12}
-    .symbol{width:44px;height:44px;display:grid;place-items:center;border-radius:12px;background:#edf2f8;color:var(--blue);font-size:1.3rem;margin-bottom:14px}
-    .card h3{margin:0 0 7px;color:var(--navy)}.card p{color:var(--muted);margin:0 0 15px;font-size:.95rem}
-    .card a{font-weight:700;color:var(--blue)}.card a:hover{text-decoration:underline}
-    .band{background:#eaf0f6}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-    .step{padding:22px;background:white;border-radius:14px}.step b{color:var(--gold);font-size:1.3rem}
-    footer{background:var(--navy);color:#dbe5f1;padding:30px 0;font-size:.9rem}
-    footer .foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
-    .empty{display:none;color:var(--muted);padding:18px}
-    @media(max-width:760px){.hero-grid{grid-template-columns:1fr}.hero-mark{display:none}.cards,.steps{grid-template-columns:1fr 1fr}nav{gap:12px;font-size:.82rem}.section-head{align-items:start;flex-direction:column}}
-    @media(max-width:480px){.cards,.steps{grid-template-columns:1fr}.nav{flex-direction:column;align-items:flex-start}nav{flex-wrap:wrap}.hero{padding:55px 0}}
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Free law notes, Bare Acts, case laws and GNDU question papers for Indian law students.">
+<title>LawStudy India | Law Made Simple</title>
+<style>
+:root {
+  --navy:#10233f;
+  --blue:#234d78;
+  --gold:#d5a64b;
+  --paper:#f6f7fa;
+  --ink:#1c2635;
+  --muted:#657184;
+  --white:#fff;
+}
+* { box-sizing:border-box; }
+body {
+  margin:0;
+  font-family:Arial,sans-serif;
+  background:var(--paper);
+  color:var(--ink);
+  line-height:1.6;
+}
+header {
+  background:var(--navy);
+  color:white;
+  padding:18px 7%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:12px;
+}
+.logo { font-size:23px;font-weight:bold;color:white; }
+nav a {
+  color:white;text-decoration:none;
+  margin-left:18px;font-size:14px;
+}
+.hero {
+  background:linear-gradient(120deg,#10233f,#234d78);
+  color:white;padding:75px 8%;
+}
+.hero h1 { font-size:clamp(35px,6vw,55px);line-height:1.15;margin:10px 0; }
+.hero p { max-width:620px;color:#e2e8f0;font-size:17px; }
+.btn {
+  display:inline-block;background:var(--gold);
+  color:#10233f;text-decoration:none;
+  padding:12px 22px;border-radius:5px;
+  font-weight:bold;margin-top:15px;
+}
+section { padding:48px 8%; }
+.section-title { text-align:center;margin-bottom:30px; }
+.section-title h2 { color:var(--navy);font-size:30px; }
+.cards {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+  gap:20px;
+}
+.card {
+  background:white;padding:25px;border-radius:10px;
+  border:1px solid #e1e5eb;
+  box-shadow:0 4px 15px rgba(0,0,0,.04);
+}
+.card h3 { color:var(--navy);margin-top:0; }
+.card p { color:var(--muted); }
+.card a { color:var(--blue);font-weight:bold;text-decoration:none; }
+.highlight { background:#eaf0f6; }
+footer {
+  background:var(--navy);color:white;
+  padding:28px 8%;text-align:center;
+}
+footer p { color:#d5dce6;font-size:14px; }
+</style>
 </head>
 <body>
+
 <header>
-  <div class="container nav">
-    <a class="brand" href="#"><span>⚖</span> LawStudy India</a>
-    <nav aria-label="Main navigation">
-      <a href="#subjects">Subjects</a><a href="#resources">Resources</a><a href="#about">About</a>
-    </nav>
-  </div>
+  <div class="logo">⚖ LawStudy India</div>
+  <nav>
+    <a href="#courses">Courses</a>
+    <a href="#papers">Question Papers</a>
+    <a href="#resources">Resources</a>
+    <a href="#about">About</a>
+  </nav>
 </header>
 
-<main>
-  <section class="hero">
-    <div class="container hero-grid">
-      <div>
-        <div class="eyebrow">For Indian law students</div>
-        <h1>Understand law.<br>Prepare with confidence.</h1>
-        <p>Free, student-friendly law notes, Bare Act explanations and exam-focused resources — written in simple English.</p>
-        <div class="actions"><a class="btn" href="#subjects">Explore Study Notes →</a><a class="btn btn-outline" href="#resources">Browse Resources</a></div>
-      </div>
-      <div class="hero-mark" aria-hidden="true">⚖</div>
-    </div>
-  </section>
+<div class="hero">
+  <p>FOR INDIAN LAW STUDENTS</p>
+  <h1>Understand Law.<br>Prepare with Confidence.</h1>
+  <p>Free law notes, Bare Act explanations, important case laws and university question papers — all in simple English.</p>
+  <a class="btn" href="#courses">Explore Law Courses →</a>
+</div>
 
-  <section id="subjects">
-    <div class="container">
-      <div class="section-head">
-        <div><h2>Study by subject</h2><p>Start with a subject and build your understanding step by step.</p></div>
-        <input class="search" id="subjectSearch" type="search" placeholder="Search subjects…" aria-label="Search subjects">
-      </div>
-      <div class="cards" id="subjectCards">
-        <article class="card" data-search="criminal law bns bharatiya nyaya sanhita"><div class="symbol">§</div><h3>Criminal Law (BNS)</h3><p>Key offences, general principles, sections and exam-ready explanations.</p><a href="#resources">Notes coming soon →</a></article>
-        <article class="card" data-search="constitutional law constitution india articles"><div class="symbol">🏛</div><h3>Constitutional Law</h3><p>Constitutional articles, fundamental rights, duties and landmark cases.</p><a href="#resources">Notes coming soon →</a></article>
-        <article class="card" data-search="civil procedure code cpc orders sections"><div class="symbol">📘</div><h3>Civil Procedure (CPC)</h3><p>Important sections, orders, rules and procedural concepts in simple words.</p><a href="#resources">Notes coming soon →</a></article>
-        <article class="card" data-search="consumer protection competition law"><div class="symbol">🛡</div><h3>Consumer & Competition Law</h3><p>Consumer rights, group actions, redressal and competition concepts.</p><a href="#resources">Notes coming soon →</a></article>
-        <article class="card" data-search="professional ethics advocates bar council misconduct"><div class="symbol">⚖</div><h3>Professional Ethics</h3><p>Advocate duties, Bar Councils, professional misconduct and case law.</p><a href="#resources">Notes coming soon →</a></article>
-        <article class="card" data-search="income tax law taxation allowances perquisites"><div class="symbol">🧾</div><h3>Income Tax Law</h3><p>Tax concepts and provisions explained with student-friendly examples.</p><a href="#resources">Notes coming soon →</a></article>
-      </div>
-      <p class="empty" id="emptyMessage">No subjects match your search. Try another keyword.</p>
+<section id="courses">
+  <div class="section-title">
+    <h2>Explore Law Courses</h2>
+    <p>Choose your law degree programme.</p>
+  </div>
+  <div class="cards">
+    <div class="card">
+      <h3>3-Year LL.B.</h3>
+      <p>Semester 1 to Semester 6 study material, notes and question papers.</p>
+      <a href="#papers">Explore Course →</a>
     </div>
-  </section>
+    <div class="card">
+      <h3>5-Year Integrated LL.B.</h3>
+      <p>BA LL.B. and BBA LL.B. semester-wise study resources.</p>
+      <a href="#papers">Explore Course →</a>
+    </div>
+  </div>
+</section>
 
-  <section class="band" id="resources">
-    <div class="container">
-      <div class="section-head"><div><h2>Student resources</h2><p>Everything you need for a more organised study routine.</p></div></div>
-      <div class="cards">
-        <article class="card"><div class="symbol">📝</div><h3>Exam-oriented answers</h3><p>Structured answers for short and long questions, with key legal points.</p></article>
-        <article class="card"><div class="symbol">📚</div><h3>Bare Acts & sections</h3><p>Understand legal provisions section by section, without complicated language.</p></article>
-        <article class="card"><div class="symbol">📄</div><h3>PDF notes & PYQs</h3><p>Downloadable notes and previous-year papers will be added subject-wise.</p></article>
-      </div>
+<section id="papers" class="highlight">
+  <div class="section-title">
+    <h2>University Question Papers</h2>
+    <p>Previous-year papers organised for easy access.</p>
+  </div>
+  <div class="cards">
+    <div class="card">
+      <h3>Guru Nanak Dev University</h3>
+      <p>GNDU, Amritsar — 3-Year LL.B. and 5-Year Integrated Law courses.</p>
+      <a href="#gndu">Explore GNDU →</a>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section id="about">
-    <div class="container">
-      <div class="section-head"><div><h2>Law learning, made simpler</h2><p>A growing learning platform designed to make legal study easier and more accessible.</p></div></div>
-      <div class="steps">
-        <div class="step"><b>01</b><h3>Learn simply</h3><p>Clear explanations and important legal terms.</p></div>
-        <div class="step"><b>02</b><h3>Prepare smartly</h3><p>Exam-focused points, cases and revision resources.</p></div>
-        <div class="step"><b>03</b><h3>Study freely</h3><p>Accessible resources for students, with no paid subscription planned.</p></div>
-      </div>
+<section id="gndu">
+  <div class="section-title">
+    <h2>GNDU Law Question Papers</h2>
+    <p>Select your course.</p>
+  </div>
+  <div class="cards">
+    <div class="card">
+      <h3>3-Year LL.B.</h3>
+      <p>Semester 1 · 2 · 3 · 4 · 5 · 6</p>
+      <a href="#resources">View study resources →</a>
     </div>
-  </section>
-</main>
-<footer><div class="container foot"><span>© 2026 LawStudy India · Student learning project</span><span>Educational information only; not legal advice.</span></div></footer>
-<script>
-  const search = document.getElementById('subjectSearch');
-  const cards = [...document.querySelectorAll('#subjectCards .card')];
-  const empty = document.getElementById('emptyMessage');
-  search.addEventListener('input', () => {
-    const term = search.value.trim().toLowerCase();
-    let visible = 0;
-    cards.forEach(card => {
-      const match = card.dataset.search.includes(term) || card.innerText.toLowerCase().includes(term);
-      card.style.display = match ? '' : 'none';
-      if (match) visible++;
-    });
-    empty.style.display = visible ? 'none' : 'block';
-  });
-</script>
+    <div class="card">
+      <h3>5-Year Integrated LL.B.</h3>
+      <p>BA LL.B. · BBA LL.B.</p>
+      <a href="#resources">View study resources →</a>
+    </div>
+  </div>
+</section>
+
+<section id="resources" class="highlight">
+  <div class="section-title">
+    <h2>Study Resources</h2>
+    <p>Everything you need to prepare better.</p>
+  </div>
+  <div class="cards">
+    <div class="card"><h3>📚 Law Notes</h3><p>Subject-wise notes in simple English.</p></div>
+    <div class="card"><h3>⚖ Bare Acts</h3><p>Important legal provisions explained simply.</p></div>
+    <div class="card"><h3>📖 Case Laws</h3><p>Important judgments and legal principles.</p></div>
+    <div class="card"><h3>📄 PDF Downloads</h3><p>Free study material for law students.</p></div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="section-title">
+    <h2>About LawStudy India</h2>
+    <p>A student-friendly platform created to make legal education easier and more accessible.</p>
+  </div>
+</section>
+
+<footer>
+  <h3>⚖ LawStudy India</h3>
+  <p>Learn Law. Understand Rights. Build Your Future.</p>
+  <p>Free educational resources for Indian law students.</p>
+</footer>
+
 </body>
 </html>
